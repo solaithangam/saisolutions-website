@@ -1,5 +1,5 @@
 
-const BUSINESS_EMAIL = "solaithangam.ai@gmail.com";
+const BUSINESS_EMAIL = "info@solaithangam.com";
 const WHATSAPP_NUMBER = "919789550081";
 
 const GOOGLE_APPS_SCRIPT_URL =
