@@ -143,3 +143,46 @@
   .floating-tag { font-size: 11px; }
   .eyebrow { flex-wrap: wrap; line-height: 1.7; }
 }
+
+/* Desktop alignment: preserve the compact mobile-reference composition. */
+.hero-inner { min-height: 0; padding-block: 56px 36px; align-items:center; }
+.hero { min-height: 0; }
+.hero-copy, .hero-art, .intro-content > *, .approach-heading > *, .contact-layout > * { min-width:0; }
+.hero-art { display:grid; position:relative; grid-template: 1fr / 1fr; width:100%; height: min(440px, 40vw); min-height: 360px; padding:0; gap:0; place-items:center; }
+.core-card { grid-area:1/1; width: min(270px, 66%); height:auto; aspect-ratio: 270 / 310; padding:24px 12px; justify-content:center; }
+.core-card img { width: 76%; height:auto; max-height: 72%; aspect-ratio:190/205; object-fit:contain; mix-blend-mode:normal; }
+.orbit { grid-area:1/1; max-width:94%; }
+.floating-tag { position:absolute; grid-area:auto; white-space:nowrap; }
+.tag-ai { top: 6%; right: 2%; bottom:auto; left:auto; }
+.tag-flow { bottom: 5%; left: 2%; top:auto; right:auto; }
+.core-caption { margin-top:8px; }
+.intro { grid-template-columns: minmax(0,.45fr) minmax(0,1.55fr); gap:32px; }
+.intro-content { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:32px; align-items:center; }
+.approach-heading { gap:32px; align-items:center; }
+.steps { grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.expertise-panel { min-height:0; }
+@media (min-width:701px) and (max-width:1000px) {
+ .hero-inner { grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:16px; }
+ .hero-art { min-height:340px; }
+ .floating-tag { font-size:10px; padding:9px; }
+ .intro { grid-template-columns:1fr; gap:18px; }
+ .expertise-decoration { opacity:.18; }
+}
+@media(max-width:700px) {
+ .hero-inner { padding-top:54px; padding-bottom:8px; }
+ .hero-art { height:310px; min-height:0; margin:18px 0 0; padding:0; }
+ .core-card { width:min(230px,68vw); height:258px; aspect-ratio:auto; padding:16px 12px; }
+ .core-card img { width:148px; height:168px; max-height:none; }
+ .core-caption { margin-top:2px; }
+ .tag-ai { top:8px; right:2px; }
+ .tag-flow { bottom:7px; left:2px; }
+ .floating-tag { font-size:9px; padding:8px 10px; }
+ .steps { grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; }
+}
+@media(max-width:390px) {
+ .hero-art { height:285px; }
+ .core-card { width:min(218px,68vw); height:246px; }
+ .core-card img { width:136px; height:154px; }
+ .tag-ai { top:3px; right:0; }
+ .tag-flow { bottom:3px; left:0; }
+}
