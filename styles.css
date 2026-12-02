@@ -211,3 +211,10 @@
   .section-heading { margin-bottom: 36px; }
   .steps { margin-top: 36px; }
 }
+
+/* Desktop hero: equal vertical clearance from the centered logo card. */
+@media (min-width: 701px) {
+  .hero-art { --tag-gap: 6px; container-type: inline-size; --card-width: min(270px, 66cqw); --card-half-height: calc(var(--card-width) * 310 / 540); }
+  .tag-ai { top: auto; bottom: calc(50% + var(--card-half-height) + var(--tag-gap)); right: 2%; }
+  .tag-flow { bottom: auto; top: calc(50% + var(--card-half-height) + var(--tag-gap)); left: 2%; }
+}
