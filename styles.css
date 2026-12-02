@@ -186,3 +186,28 @@
  .tag-ai { top:3px; right:0; }
  .tag-flow { bottom:3px; left:0; }
 }
+
+/* Desktop section alignment v4: keep headings and supporting copy together. */
+@media (min-width: 701px) {
+  .intro { display: block; }
+  .intro-content, .section-heading, .approach-heading {
+    display: block;
+    max-width: 820px;
+    text-align: left;
+  }
+  .intro-content { margin-top: 16px; }
+  .intro-content h2, .section-heading h2, .approach-heading h2 {
+    font-size: clamp(32px, 3.4vw, 46px);
+    line-height: 1.2;
+    max-width: 820px;
+  }
+  .intro-content p, .section-heading > p, .approach-heading > p {
+    max-width: 680px;
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+  .intro, .services, .approach { padding-block: 72px; }
+  .section-heading { margin-bottom: 36px; }
+  .steps { margin-top: 36px; }
+}
