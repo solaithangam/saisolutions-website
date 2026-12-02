@@ -225,3 +225,45 @@
     right: max(0px, calc(50% - var(--card-width) / 2 - 42px));
   }
 }
+
+/* V7: mobile labels anchored to the logo card, with equal clearances. */
+@media (max-width: 700px) {
+  .hero-art {
+    --mobile-card-width: min(230px, 68vw);
+    --mobile-card-height: 258px;
+    --mobile-tag-gap: 6px;
+    height: calc(var(--mobile-card-height) + 92px);
+    overflow: visible;
+  }
+  .tag-ai {
+    top: auto;
+    bottom: calc(50% + var(--mobile-card-height) / 2 + var(--mobile-tag-gap));
+    right: max(0px, calc(50% - var(--mobile-card-width) / 2 - 28px));
+  }
+  .tag-flow {
+    bottom: auto;
+    top: calc(50% + var(--mobile-card-height) / 2 + var(--mobile-tag-gap));
+    left: max(0px, calc(50% - var(--mobile-card-width) / 2 - 28px));
+  }
+}
+@media (max-width: 390px) {
+  .hero-art { --mobile-card-width: min(218px, 68vw); --mobile-card-height: 246px; }
+}
+/* Flat contact submit button: no bottom shadow or hover displacement. */
+.contact-form .submit {
+  display: flex;
+  width: 100%;
+  min-height: 46px;
+  padding: 13px 16px;
+  gap: 10px;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: none;
+  transform: none;
+  appearance: none;
+  font-family: inherit;
+  line-height: 1.4;
+  transition: filter .2s;
+}
+.contact-form .submit:hover, .contact-form .submit:active,
+.contact-form .submit:disabled { box-shadow: none; transform: none; }
