@@ -218,3 +218,10 @@
   .tag-ai { top: auto; bottom: calc(50% + var(--card-half-height) + var(--tag-gap)); right: 2%; }
   .tag-flow { bottom: auto; top: calc(50% + var(--card-half-height) + var(--tag-gap)); left: 2%; }
 }
+
+/* V6: center the upper label over the card's right edge, desktop only. */
+@media (min-width: 701px) {
+  .tag-ai {
+    right: max(0px, calc(50% - var(--card-width) / 2 - 42px));
+  }
+}
