@@ -70,6 +70,7 @@ if (contactForm && formNote) {
       "Please wait while we submit your enquiry.";
 
     formNote.style.display = "block";
+    formNote.style.color = "";
 
     try {
       const formData = new FormData(contactForm);
